@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nivhax.github.io/sitemap.xml

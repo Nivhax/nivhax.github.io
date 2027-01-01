@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nivhax Store by NIKHIL. Download MiCam for Android and Windows and discover upcoming apps.">
+  <link rel="canonical" href="https://nivhax.github.io/">
+  <meta name="theme-color" content="#141311">
+  <meta property="og:title" content="Nivhax Store">
+  <meta property="og:description" content="Download MiCam for Android and Windows and discover upcoming apps from Nivhax.">
+  <title>Nivhax Store · Apps by NIKHIL</title>
+  <link rel="icon" href="assets/micam.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="apps.js" defer></script>
+  <script src="store.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="shell header-row">
+      <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true">N</span><span>Nivhax<span class="store-word"> Store</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#apps">Apps</a>
+        <a href="#upcoming">Upcoming</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="featured" id="apps" aria-labelledby="featured-title">
+      <div class="feature-copy">
+        <div class="feature-meta"><img src="assets/micam.png" width="52" height="52" alt=""><span>Android + Windows</span></div>
+        <h1 id="featured-title">MiCam</h1>
+        <p class="tagline">Your phone.<br>Your PC. Connected.</p>
+        <p class="description">Use your Android phone as a remote microphone, speaker, or camera preview for Windows over your local Wi‑Fi or hotspot.</p>
+        <div class="downloads">
+          <a class="button primary" href="https://github.com/Nivhax/MiCam/releases/download/v1/MiCam.apk">Download for Android <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/Nivhax/MiCam/releases/download/v1/MiCam-Setup.exe">Download for Windows <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="release-meta"><span>v1</span><a href="https://github.com/Nivhax/MiCam/releases/tag/v1">Release details <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="feature-preview">
+        <div class="app-window">
+          <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><span class="window-title">MiCam for Windows</span></div>
+          <img src="assets/micam-desktop.png" width="1800" height="1125" alt="MiCam for Windows showing its connection, phone camera, microphone, and speaker panels">
+        </div>
+        <figcaption>MiCam for Windows</figcaption>
+      </figure>
+    </section>
+
+    <section class="section catalog-section" id="more-apps" hidden aria-labelledby="catalog-title">
+      <h2 id="catalog-title">More apps</h2>
+      <div class="catalog" id="catalog"></div>
+    </section>
+
+    <section class="section upcoming-section" id="upcoming" aria-labelledby="upcoming-title">
+      <div class="section-heading"><h2 id="upcoming-title">Upcoming</h2></div>
+      <div class="catalog" id="upcoming-apps"></div>
+      <p class="empty" id="upcoming-empty">There are no announced apps yet.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <span class="footer-brand">Nivhax Store <span>by NIKHIL</span></span>
+      <a href="https://github.com/Nivhax/MiCam/issues">MiCam support <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
+
