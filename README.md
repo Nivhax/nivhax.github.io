@@ -1,4 +1,4 @@
-# Nivhax Store
+# Nivhax
 
 Open index.html to preview the site. The site is static and works without a backend or API key.
 

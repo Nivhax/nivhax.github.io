@@ -20,7 +20,7 @@ img { display: block; max-width: 100%; height: auto; }
 .header-row, .footer-row { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .wordmark { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-weight: 750; letter-spacing: -.025em; white-space: nowrap; }
 .brand-mark { display: grid; place-items: center; width: 34px; height: 34px; background: var(--accent); color: #23180d; border-radius: 9px; font-weight: 850; }
-.store-word, nav a, .footer-row a, .footer-brand span { color: var(--muted); }
+nav a, .footer-row a, .footer-brand span { color: var(--muted); }
 nav { display: flex; gap: clamp(15px, 3vw, 40px); }
 nav a, .footer-row a { text-decoration: none; font-size: .9rem; }
 nav a:hover, .footer-row a:hover { color: var(--accent); }
